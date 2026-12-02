@@ -1,0 +1,5 @@
+# Python 3.11.9 (Windows 11 x64); exact pins for the offline evidence pipeline
+playwright==1.64.1
+openpyxl==3.1.5
+Pillow==13.0.0
+pytest==8.3.4
