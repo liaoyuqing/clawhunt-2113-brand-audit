@@ -11,7 +11,7 @@
 brand-spec/            品牌规范 v2.3（11 章）与 design tokens
 corpus/                40 个可运行抽样页面（12 工作台 / 12 小程序 / 6 官网 / 10 物料）
   pages.json           抽样清单：id、名称、画布尺寸、文件
-  shared/              共用样式与图形资产（SVG 标志、插图、照片占位图形）
+  shared/              共用样式与图形资产（SVG 标志、插图、照片示意图形）
 audit/
   wcag.py              WCAG 2.1 对比度计算（含 alpha 合成、大字判定）
   collect.py           Playwright 采集：文本/样式/标志/图标/插图/文案 + axe-core
@@ -19,12 +19,12 @@ audit/
   suggestions.json     20 条修订建议（按规范章节、优先级、回指偏差）
   build.py             生成 Excel / CSV / 修订建议 MD / 标注截图 / 复核表
 deliverables/
-  品牌落地偏差清单.xlsx  4 个工作表：偏差清单（含截图）、对比度实测、抽样覆盖、修订建议索引
-  品牌修订建议.md        按第 2–10 章归类，含规范缺口清单
-  偏差清单.csv           UTF-8 BOM，便于二次筛选
+  brand-audit-findings.xlsx  4 个工作表：偏差清单（含截图）、对比度实测、抽样覆盖、修订建议索引
+  brand-revision-proposal.md 按第 2–10 章归类，含规范缺口清单
+  brand-audit-findings.csv   UTF-8 BOM，便于二次筛选
 docs/evidence/
   screenshots/full/     40 张整页截图
-  annotated/            64 张带 B-xxx 红框标注的整页截图
+  annotated/            64 张带 B-001…B-064 红框标注的整页截图
   crops/                64 张标注局部图（Excel 内嵌）
   raw/                  40 份原始采集 JSON（实测值来源）
   contrast-log.md       对比度实测记录（前景/背景/字号/字重/比值/余量）

@@ -104,7 +104,7 @@ def test_annotated_images():
 
 def test_excel_structure():
     from openpyxl import load_workbook
-    wb = load_workbook(ROOT / "deliverables" / "品牌落地偏差清单.xlsx")
+    wb = load_workbook(ROOT / "deliverables" / "brand-audit-findings.xlsx")
     ws = wb["偏差清单"]
     assert ws.max_row == len(FINDINGS) + 1
     heads = [c.value for c in ws[1]]
@@ -116,7 +116,7 @@ def test_excel_structure():
 
 
 def test_revision_markdown_sections():
-    text = (ROOT / "deliverables" / "品牌修订建议.md").read_text(encoding="utf-8")
+    text = (ROOT / "deliverables" / "brand-revision-proposal.md").read_text(encoding="utf-8")
     for ch in ("第 2 章 色彩", "第 3 章 字体", "第 4 章 标志", "第 5 章 图标", "第 6 章 间距",
                "第 7 章 插图", "第 8 章 文案", "第 9 章 物料", "第 10 章 可访问性"):
         assert ch in text, ch

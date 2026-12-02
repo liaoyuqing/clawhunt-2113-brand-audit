@@ -325,10 +325,10 @@ def main():
     for i, w in enumerate([9, 16, 40, 8, 50, 8], 1):
         ws4.column_dimensions[get_column_letter(i)].width = w
 
-    xlsx = OUT / "品牌落地偏差清单.xlsx"
+    xlsx = OUT / "brand-audit-findings.xlsx"
     wb.save(xlsx)
 
-    with (OUT / "偏差清单.csv").open("w", encoding="utf-8-sig", newline="") as fh:
+    with (OUT / "brand-audit-findings.csv").open("w", encoding="utf-8-sig", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(headers[:-1])
         for f in resolved:
@@ -372,7 +372,7 @@ def main():
     md += ["", "## 四、复测方式", "",
            "- 对比度：python audit/collect.py 重新采集，python audit/build.py 重新生成，差值 >0.02 视为回归。",
            "- 结构与文案：pytest tests/ -q，覆盖偏差条数、页面覆盖、建议回指、禁用词与截图完整性。", ""]
-    (OUT / "品牌修订建议.md").write_text("\n".join(md), encoding="utf-8")
+    (OUT / "brand-revision-proposal.md").write_text("\n".join(md), encoding="utf-8")
 
     print("findings=%d annotated=%d contrast=%d xlsx=%s" % (len(resolved), n, len(contrast_rows), xlsx.name))
 
