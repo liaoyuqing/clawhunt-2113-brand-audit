@@ -1,0 +1,366 @@
+{
+ "id": "P10",
+ "category": "material",
+ "name": "白皮书封面",
+ "file": "materials/P10-whitepaper.html",
+ "viewport": {
+  "w": 1240,
+  "h": 1754
+ },
+ "texts": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+   "text": "产业资源连接白皮书 2026",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 88,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "104px",
+   "tabular": "normal",
+   "rect": {
+    "x": 100,
+    "y": 240,
+    "w": 528,
+    "h": 208
+   },
+   "ratio": 16.87,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+   "text": "从空间运营到产业服务",
+   "fg": "rgb(90, 98, 112)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 44,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "64px",
+   "tabular": "normal",
+   "rect": {
+    "x": 100,
+    "y": 600,
+    "w": 440,
+    "h": 64
+   },
+   "ratio": 6.15,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+   "text": "基于 100 家会员企业与 36,000 次资源匹配的观察",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 32,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "44.8px",
+   "tabular": "normal",
+   "rect": {
+    "x": 100,
+    "y": 760,
+    "w": 708,
+    "h": 45
+   },
+   "ratio": 16.87,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)",
+   "text": "合序会员空间研究院",
+   "fg": "rgb(90, 98, 112)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 28,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 100,
+    "y": 1497,
+    "w": 252,
+    "h": 37
+   },
+   "ratio": 6.15,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)",
+   "text": "2026 年 12 月",
+   "fg": "rgb(90, 98, 112)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 34,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 100,
+    "y": 1549,
+    "w": 218,
+    "h": 45
+   },
+   "ratio": 6.15,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(9)",
+   "text": "内部资料",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 34,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 1004,
+    "y": 1549,
+    "w": 136,
+    "h": 45
+   },
+   "ratio": 3.1,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  }
+ ],
+ "styles": {
+  "fontSizes": {
+   "16": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)"
+    ]
+   },
+   "28": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)"
+    ]
+   },
+   "32": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "34": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(9)"
+    ]
+   },
+   "44": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "88": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "weights": {
+   "400": {
+    "count": 6,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "600": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "families": {
+   "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif": {
+    "count": 7,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   }
+  },
+  "lineHeights": {
+   "NaN": {
+    "count": 4,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   },
+   "1.18": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   },
+   "1.45": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "1.4": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   }
+  },
+  "gaps": {},
+  "paddings": {},
+  "margins": {},
+  "radii": {},
+  "rowHeights": {},
+  "fgColors": {
+   "rgb(26, 29, 36)": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "rgb(90, 98, 112)": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   },
+   "rgb(138, 147, 163)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(9)"
+    ]
+   }
+  },
+  "bgColors": {
+   "rgb(255, 255, 255)": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(1)"
+    ]
+   },
+   "rgb(232, 238, 252)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(2)"
+    ]
+   }
+  }
+ },
+ "logos": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(3)>img:nth-of-type(1)",
+   "src": "../shared/logo-primary.svg",
+   "rect": {
+    "x": 100,
+    "y": 102,
+    "w": 68,
+    "h": 15
+   },
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "ratio": NaN,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "boxShadow": "none",
+   "gap": 100,
+   "nearest": "div",
+   "edgeGap": 100
+  }
+ ],
+ "icons": [],
+ "images": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(3)>img:nth-of-type(1)",
+   "alt": "合序会员空间",
+   "src": "../shared/logo-primary.svg",
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "rendered": {
+    "w": 68,
+    "h": 15
+   },
+   "ratio": 4.533333333333333,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "objectFit": "fill",
+   "borderRadius": "0px"
+  }
+ ],
+ "copyHits": [],
+ "axe": {
+  "violations": [],
+  "incomplete": [],
+  "testEngine": {
+   "name": "axe-core",
+   "version": "4.10.2"
+  }
+ }
+}

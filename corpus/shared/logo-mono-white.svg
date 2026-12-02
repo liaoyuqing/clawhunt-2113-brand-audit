@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" width="180" height="40" role="img" aria-label="合序会员空间">
+  <g fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round">
+    <rect x="4" y="8" width="24" height="24" rx="7"/>
+    <path d="M11 20h10M16 15v10"/>
+  </g>
+  <text x="38" y="26" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">合序</text>
+  <text x="86" y="25" font-family="Segoe UI, Inter, sans-serif" font-size="10" letter-spacing="2.6" fill="#E8EEFC">MEMBER HUB</text>
+</svg>

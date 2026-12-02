@@ -1,0 +1,312 @@
+{
+ "id": "P03",
+ "category": "material",
+ "name": "公众号头图",
+ "file": "materials/P03-wechat-cover.html",
+ "viewport": {
+  "w": 900,
+  "h": 383
+ },
+ "texts": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+   "text": "把空间里的相遇变成生意",
+   "fg": "rgb(255, 255, 255)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 52,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "64px",
+   "tabular": "normal",
+   "rect": {
+    "x": 60,
+    "y": 130,
+    "w": 364,
+    "h": 128
+   },
+   "ratio": 1.0,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+   "text": "合序会员空间 · 产业资源连接平台",
+   "fg": "rgb(214, 226, 250)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 16,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 60,
+    "y": 348,
+    "w": 237,
+    "h": 21
+   },
+   "ratio": 1.3,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  }
+ ],
+ "styles": {
+  "fontSizes": {
+   "16": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "52": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "weights": {
+   "400": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "600": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "families": {
+   "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   }
+  },
+  "lineHeights": {
+   "NaN": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "1.23": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "gaps": {},
+  "paddings": {},
+  "margins": {},
+  "radii": {
+   "50%": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(2)"
+    ]
+   }
+  },
+  "rowHeights": {},
+  "fgColors": {
+   "rgb(26, 29, 36)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)"
+    ]
+   },
+   "rgb(255, 255, 255)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   },
+   "rgb(214, 226, 250)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   }
+  },
+  "bgColors": {
+   "rgb(255, 255, 255)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)"
+    ]
+   },
+   "rgb(200, 161, 90)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(2)"
+    ]
+   }
+  }
+ },
+ "logos": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(3)>img:nth-of-type(1)",
+   "src": "../shared/logo-mono-white.svg",
+   "rect": {
+    "x": 60,
+    "y": 49,
+    "w": 72,
+    "h": 16
+   },
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "ratio": NaN,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "boxShadow": "none",
+   "gap": 49,
+   "nearest": "div",
+   "edgeGap": 49
+  }
+ ],
+ "icons": [],
+ "images": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(3)>img:nth-of-type(1)",
+   "alt": "合序会员空间",
+   "src": "../shared/logo-mono-white.svg",
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "rendered": {
+    "w": 72,
+    "h": 16
+   },
+   "ratio": 4.5,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "objectFit": "fill",
+   "borderRadius": "0px"
+  }
+ ],
+ "copyHits": [],
+ "axe": {
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+    "nodes": [
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": null,
+         "bgColor": null,
+         "contrastRatio": 0,
+         "fontSize": "39.0pt (52px)",
+         "fontWeight": "normal",
+         "messageKey": "bgGradient",
+         "expectedContrastRatio": "3:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(120deg,#123A9E,#1A4FD6 70%)\"></div>",
+          "target": [
+           ".canvas > div:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element's background color could not be determined due to a background gradient"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;left:60px;top:130px;color:#fff;font-size:52px;line-height:64px;font-weight:600\">把空间里的相遇<br>变成生意</div>",
+      "target": [
+       "div:nth-child(4)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": null,
+         "bgColor": null,
+         "contrastRatio": 0,
+         "fontSize": "12.0pt (16px)",
+         "fontWeight": "normal",
+         "messageKey": "bgGradient",
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(120deg,#123A9E,#1A4FD6 70%)\"></div>",
+          "target": [
+           ".canvas > div:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element's background color could not be determined due to a background gradient"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;left:60px;bottom:14px;color:#D6E2FA;font-size:16px\">合序会员空间 · 产业资源连接平台</div>",
+      "target": [
+       "div:nth-child(5)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+     }
+    ]
+   }
+  ],
+  "testEngine": {
+   "name": "axe-core",
+   "version": "4.10.2"
+  }
+ }
+}

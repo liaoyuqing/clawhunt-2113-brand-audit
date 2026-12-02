@@ -1,0 +1,1381 @@
+{
+ "id": "M11",
+ "category": "miniprogram",
+ "name": "入会申请",
+ "file": "miniprogram/M11-apply.html",
+ "viewport": {
+  "w": 375,
+  "h": 812
+ },
+ "texts": [
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span:nth-of-type(1)",
+   "text": "9:41",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 16,
+    "y": 13,
+    "w": 24,
+    "h": 19
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span.sig:nth-of-type(2)",
+   "text": "●●● ▮",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 320,
+    "y": 13,
+    "w": 39,
+    "h": 19
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.navbar:nth-of-type(2)",
+   "text": "入会申请",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 16,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "25.136px",
+   "tabular": "normal",
+   "rect": {
+    "x": 0,
+    "y": 44,
+    "w": 375,
+    "h": 44
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>h2:nth-of-type(1)",
+   "text": "企业信息",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 16,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "24px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 120,
+    "w": 311,
+    "h": 24
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(1)>label:nth-of-type(1)",
+   "text": "企业名称",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 156,
+    "w": 311,
+    "h": 19
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(1)>div.input:nth-of-type(1)",
+   "text": "请输入企业全称",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 14,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "21.994px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 183,
+    "w": 311,
+    "h": 44
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(2)>label:nth-of-type(1)",
+   "text": "统一社会信用代码",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 245,
+    "w": 311,
+    "h": 19
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(2)>div.input:nth-of-type(1)",
+   "text": "请输入 18 位代码",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 14,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "21.994px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 272,
+    "w": 311,
+    "h": 44
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(3)>label:nth-of-type(1)",
+   "text": "所属行业",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 334,
+    "w": 311,
+    "h": 19
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(3)>div.input:nth-of-type(1)",
+   "text": "请选择行业",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 14,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "21.994px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 361,
+    "w": 311,
+    "h": 44
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(4)>label:nth-of-type(1)",
+   "text": "员工规模",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 423,
+    "w": 311,
+    "h": 19
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(4)>div.input:nth-of-type(1)",
+   "text": "请选择规模",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 14,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "21.994px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 449,
+    "w": 311,
+    "h": 44
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>h2:nth-of-type(1)",
+   "text": "联系人",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 16,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "24px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 555,
+    "w": 311,
+    "h": 24
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>div.field:nth-of-type(1)>label:nth-of-type(1)",
+   "text": "姓名",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 591,
+    "w": 311,
+    "h": 19
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>div.field:nth-of-type(1)>div.input:nth-of-type(1)",
+   "text": "请输入姓名",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 14,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "21.994px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 618,
+    "w": 311,
+    "h": 44
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>div.field:nth-of-type(2)>label:nth-of-type(1)",
+   "text": "职务",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 680,
+    "w": 311,
+    "h": 19
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>div.field:nth-of-type(2)>div.input:nth-of-type(1)",
+   "text": "请输入职务",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 14,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "21.994px",
+   "tabular": "normal",
+   "rect": {
+    "x": 32,
+    "y": 707,
+    "w": 311,
+    "h": 44
+   },
+   "ratio": 16.87,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>button.btn:nth-of-type(1)",
+   "text": "提交申请",
+   "fg": "rgb(255, 255, 255)",
+   "bg": [
+    "rgb(26, 79, 214)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 16,
+   "weight": 400,
+   "family": "Arial",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 16,
+    "y": 785,
+    "w": 343,
+    "h": 44
+   },
+   "ratio": 6.7,
+   "required": 4.5,
+   "large": false,
+   "background": "#1A4FD6",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>p.meta:nth-of-type(1)",
+   "text": "提交后 2 个工作日内完成初审",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 12,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "18.852px",
+   "tabular": "normal",
+   "rect": {
+    "x": 16,
+    "y": 837,
+    "w": 343,
+    "h": 19
+   },
+   "ratio": 2.88,
+   "required": 4.5,
+   "large": false,
+   "background": "#F5F7FA",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(1)>span:nth-of-type(1)",
+   "text": "首页",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 11,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "17.281px",
+   "tabular": "normal",
+   "rect": {
+    "x": 36,
+    "y": 925,
+    "w": 22,
+    "h": 17
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(2)>span:nth-of-type(1)",
+   "text": "资源",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 11,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "17.281px",
+   "tabular": "normal",
+   "rect": {
+    "x": 130,
+    "y": 925,
+    "w": 22,
+    "h": 17
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(3)>span:nth-of-type(1)",
+   "text": "消息",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 11,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "17.281px",
+   "tabular": "normal",
+   "rect": {
+    "x": 223,
+    "y": 925,
+    "w": 22,
+    "h": 17
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(4)>span:nth-of-type(1)",
+   "text": "我的",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 247, 250)",
+    "rgb(245, 247, 250)"
+   ],
+   "bgImage": false,
+   "size": 11,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "17.281px",
+   "tabular": "normal",
+   "rect": {
+    "x": 317,
+    "y": 925,
+    "w": 22,
+    "h": 17
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  }
+ ],
+ "styles": {
+  "fontSizes": {
+   "11": {
+    "count": 8,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(1)>span:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(2)"
+    ]
+   },
+   "12": {
+    "count": 10,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span.sig:nth-of-type(2)"
+    ]
+   },
+   "14": {
+    "count": 17,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)"
+    ]
+   },
+   "16": {
+    "count": 4,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.navbar:nth-of-type(2)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>h2:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>h2:nth-of-type(1)"
+    ]
+   }
+  },
+  "weights": {
+   "400": {
+    "count": 36,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span:nth-of-type(1)"
+    ]
+   },
+   "600": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.navbar:nth-of-type(2)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>h2:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>h2:nth-of-type(1)"
+    ]
+   }
+  },
+  "families": {
+   "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif": {
+    "count": 38,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span:nth-of-type(1)"
+    ]
+   },
+   "Arial": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>button.btn:nth-of-type(1)"
+    ]
+   }
+  },
+  "lineHeights": {
+   "1.57": {
+    "count": 36,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span:nth-of-type(1)"
+    ]
+   },
+   "1.5": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>h2:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>h2:nth-of-type(1)"
+    ]
+   },
+   "NaN": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>button.btn:nth-of-type(1)"
+    ]
+   }
+  },
+  "gaps": {
+   "4px": {
+    "count": 5,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span.sig:nth-of-type(2)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(2)"
+    ]
+   },
+   "8px": {
+    "count": 6,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(2)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(3)"
+    ]
+   }
+  },
+  "paddings": {
+   "0px/16px": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)"
+    ]
+   },
+   "16px/16px": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)"
+    ]
+   },
+   "0px/12px": {
+    "count": 6,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(1)>div.input:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(2)>div.input:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(3)>div.input:nth-of-type(1)"
+    ]
+   },
+   "1px/6px": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>button.btn:nth-of-type(1)"
+    ]
+   }
+  },
+  "margins": {
+   "0px/12px": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>h2:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)>h2:nth-of-type(1)"
+    ]
+   },
+   "0px/18px": {
+    "count": 6,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(2)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(3)"
+    ]
+   },
+   "12px/0px": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)"
+    ]
+   },
+   "8px/12px": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>p.meta:nth-of-type(1)"
+    ]
+   }
+  },
+  "radii": {
+   "8px": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(2)"
+    ]
+   },
+   "4px": {
+    "count": 7,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(1)>div.input:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(2)>div.input:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(3)>div.input:nth-of-type(1)"
+    ]
+   }
+  },
+  "rowHeights": {},
+  "fgColors": {
+   "rgb(26, 29, 36)": {
+    "count": 23,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)>span:nth-of-type(1)"
+    ]
+   },
+   "rgb(138, 147, 163)": {
+    "count": 15,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(1)>label:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(2)>label:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)>div.field:nth-of-type(3)>label:nth-of-type(1)"
+    ]
+   },
+   "rgb(255, 255, 255)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>button.btn:nth-of-type(1)"
+    ]
+   }
+  },
+  "bgColors": {
+   "rgb(245, 247, 250)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)"
+    ]
+   },
+   "rgb(255, 255, 255)": {
+    "count": 11,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.statusbar:nth-of-type(1)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.navbar:nth-of-type(2)",
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>div.card:nth-of-type(1)"
+    ]
+   },
+   "rgb(26, 79, 214)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.page:nth-of-type(3)>button.btn:nth-of-type(1)"
+    ]
+   }
+  }
+ },
+ "logos": [],
+ "icons": [
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>div.navbar:nth-of-type(2)>span.back:nth-of-type(1)>svg:nth-of-type(1)",
+   "w": 20,
+   "h": 20,
+   "strokeWidth": "1.5",
+   "fill": "none",
+   "stroke": "currentColor",
+   "viewBox": "0 0 24 24",
+   "context": ""
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(1)>svg:nth-of-type(1)",
+   "w": 22,
+   "h": 22,
+   "strokeWidth": "1.5",
+   "fill": "none",
+   "stroke": "currentColor",
+   "viewBox": "0 0 24 24",
+   "context": "首页"
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(2)>svg:nth-of-type(1)",
+   "w": 22,
+   "h": 22,
+   "strokeWidth": "1.5",
+   "fill": "none",
+   "stroke": "currentColor",
+   "viewBox": "0 0 24 24",
+   "context": "资源"
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(3)>svg:nth-of-type(1)",
+   "w": 22,
+   "h": 22,
+   "strokeWidth": "1.5",
+   "fill": "none",
+   "stroke": "currentColor",
+   "viewBox": "0 0 24 24",
+   "context": "消息"
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.phone:nth-of-type(1)>nav.tabbar:nth-of-type(1)>a:nth-of-type(4)>svg:nth-of-type(1)",
+   "w": 22,
+   "h": 22,
+   "strokeWidth": "1.5",
+   "fill": "none",
+   "stroke": "currentColor",
+   "viewBox": "0 0 24 24",
+   "context": "我的"
+  }
+ ],
+ "images": [],
+ "copyHits": [],
+ "axe": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+    "nodes": [
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "9.0pt (12px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div class=\"card\" style=\"margin-top:0\">",
+          "target": [
+           ".card:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<label>企业名称</label>",
+      "target": [
+       ".card:nth-child(1) > .field:nth-child(2) > label"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "9.0pt (12px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div class=\"card\" style=\"margin-top:0\">",
+          "target": [
+           ".card:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<label>统一社会信用代码</label>",
+      "target": [
+       ".card:nth-child(1) > .field:nth-child(3) > label"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "9.0pt (12px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div class=\"card\" style=\"margin-top:0\">",
+          "target": [
+           ".card:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<label>所属行业</label>",
+      "target": [
+       ".field:nth-child(4) > label"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "9.0pt (12px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div class=\"card\" style=\"margin-top:0\">",
+          "target": [
+           ".card:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<label>员工规模</label>",
+      "target": [
+       ".field:nth-child(5) > label"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "9.0pt (12px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div class=\"card\"><h2>联系人</h2><div class=\"field\"><label>姓名</label><div class=\"input\">请输入姓名</div></div><div class=\"field\"><label>职务</label><div class=\"input\">请输入职务</div></div></div>",
+          "target": [
+           ".card:nth-child(2)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<label>姓名</label>",
+      "target": [
+       ".card:nth-child(2) > .field:nth-child(2) > label"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "9.0pt (12px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div class=\"card\"><h2>联系人</h2><div class=\"field\"><label>姓名</label><div class=\"input\">请输入姓名</div></div><div class=\"field\"><label>职务</label><div class=\"input\">请输入职务</div></div></div>",
+          "target": [
+           ".card:nth-child(2)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<label>职务</label>",
+      "target": [
+       ".card:nth-child(2) > .field:nth-child(3) > label"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#f5f7fa",
+         "contrastRatio": 2.88,
+         "fontSize": "9.0pt (12px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div class=\"phone\">",
+          "target": [
+           ".phone"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 2.88 (foreground color: #8a93a3, background color: #f5f7fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<p class=\"meta\" style=\"margin-top:8px\">提交后 2 个工作日内完成初审</p>",
+      "target": [
+       "p"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #8a93a3, background color: #f5f7fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "8.3pt (11px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<nav class=\"tabbar\">",
+          "target": [
+           "nav"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<span>首页</span>",
+      "target": [
+       "a:nth-child(1) > span"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "8.3pt (11px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<nav class=\"tabbar\">",
+          "target": [
+           "nav"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<span>资源</span>",
+      "target": [
+       "a:nth-child(2) > span"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "8.3pt (11px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<nav class=\"tabbar\">",
+          "target": [
+           "nav"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<span>消息</span>",
+      "target": [
+       "a:nth-child(3) > span"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "8.3pt (11px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<nav class=\"tabbar\">",
+          "target": [
+           "nav"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<span>我的</span>",
+      "target": [
+       "a:nth-child(4) > span"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+    "nodes": [
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "messageKey": "nonBmp"
+        },
+        "relatedNodes": [],
+        "impact": "serious",
+        "message": "Element content contains only non-text characters"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<span class=\"sig\">●●● ▮</span>",
+      "target": [
+       ".sig"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+     }
+    ]
+   }
+  ],
+  "testEngine": {
+   "name": "axe-core",
+   "version": "4.10.2"
+  }
+ }
+}

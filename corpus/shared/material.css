@@ -1,0 +1,13 @@
+/* 物料画布样式 */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff}
+body{font-family:"Microsoft YaHei","Noto Sans SC",PingFang SC,sans-serif;color:#1A1D24}
+.canvas{position:relative;overflow:hidden;background:#fff}
+.mark{position:absolute}
+.display{font-weight:600;letter-spacing:0}
+.kicker{font-size:20px;letter-spacing:.18em;color:#C8A15A}
+.sub{color:#5A6270}
+.qr{background:repeating-conic-gradient(#1A1D24 0 25%, #fff 0 50%) 0 0/16px 16px;border:6px solid #fff}
+.cap{font-size:18px;color:#8A93A3}
+.pill{display:inline-block;border-radius:999px;padding:8px 20px;font-size:20px}
+.photo{object-fit:cover;display:block}

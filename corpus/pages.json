@@ -1,0 +1,366 @@
+{
+  "version": "1.0",
+  "note": "40 个审计抽样对象的可运行语料（12 工作台 / 12 小程序 / 6 官网 / 10 物料）。全部企业、人物、数据均为虚构。",
+  "pages": [
+    {
+      "id": "W01",
+      "cat": "workbench",
+      "name": "数据总览",
+      "file": "workbench/W01-dashboard.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "工作台首页，4 个 KPI、增长趋势图与待办列表"
+    },
+    {
+      "id": "W02",
+      "cat": "workbench",
+      "name": "会员管理",
+      "file": "workbench/W02-members.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "会员列表，8 行表格与筛选区"
+    },
+    {
+      "id": "W03",
+      "cat": "workbench",
+      "name": "会员详情",
+      "file": "workbench/W03-member-detail.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "企业档案、服务概览与跟进记录"
+    },
+    {
+      "id": "W04",
+      "cat": "workbench",
+      "name": "商机看板",
+      "file": "workbench/W04-opportunities.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "三列看板与转化漏斗"
+    },
+    {
+      "id": "W05",
+      "cat": "workbench",
+      "name": "资源对接",
+      "file": "workbench/W05-resources.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "资源卡片网格与待匹配需求表"
+    },
+    {
+      "id": "W06",
+      "cat": "workbench",
+      "name": "知识库",
+      "file": "workbench/W06-knowledge.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "目录树与运营手册正文"
+    },
+    {
+      "id": "W07",
+      "cat": "workbench",
+      "name": "SOP 工作台",
+      "file": "workbench/W07-sop.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "七步流程、操作提示与检查项"
+    },
+    {
+      "id": "W08",
+      "cat": "workbench",
+      "name": "招商工作台",
+      "file": "workbench/W08-investment.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "招商漏斗、业务员台账与重点线索"
+    },
+    {
+      "id": "W09",
+      "cat": "workbench",
+      "name": "数据看板",
+      "file": "workbench/W09-analytics.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "深色大屏预览与行业分布"
+    },
+    {
+      "id": "W10",
+      "cat": "workbench",
+      "name": "合同与账单",
+      "file": "workbench/W10-billing.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "到期提醒、账单明细与回款进度"
+    },
+    {
+      "id": "W11",
+      "cat": "workbench",
+      "name": "消息中心",
+      "file": "workbench/W11-messages.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "消息列表、未读徽标与偏好设置"
+    },
+    {
+      "id": "W12",
+      "cat": "workbench",
+      "name": "设置与权限",
+      "file": "workbench/W12-settings.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "企业信息、账号安全与成员权限"
+    },
+    {
+      "id": "M01",
+      "cat": "miniprogram",
+      "name": "小程序首页",
+      "file": "miniprogram/M01-home.html",
+      "w": 375,
+      "h": 812,
+      "desc": "品牌主张、推荐资源与近期活动"
+    },
+    {
+      "id": "M02",
+      "cat": "miniprogram",
+      "name": "会员权益",
+      "file": "miniprogram/M02-benefits.html",
+      "w": 375,
+      "h": 812,
+      "desc": "权益卡片与权益说明"
+    },
+    {
+      "id": "M03",
+      "cat": "miniprogram",
+      "name": "活动列表",
+      "file": "miniprogram/M03-events.html",
+      "w": 375,
+      "h": 812,
+      "desc": "活动分类与三张活动卡"
+    },
+    {
+      "id": "M04",
+      "cat": "miniprogram",
+      "name": "活动详情",
+      "file": "miniprogram/M04-event-detail.html",
+      "w": 375,
+      "h": 812,
+      "desc": "活动主图、正文、嘉宾与报名"
+    },
+    {
+      "id": "M05",
+      "cat": "miniprogram",
+      "name": "资源大厅",
+      "file": "miniprogram/M05-resources.html",
+      "w": 375,
+      "h": 812,
+      "desc": "资源卡片与需求广场"
+    },
+    {
+      "id": "M06",
+      "cat": "miniprogram",
+      "name": "商机详情",
+      "file": "miniprogram/M06-opportunity.html",
+      "w": 375,
+      "h": 812,
+      "desc": "商机金额、需求说明与推进记录"
+    },
+    {
+      "id": "M07",
+      "cat": "miniprogram",
+      "name": "我的名片",
+      "file": "miniprogram/M07-card.html",
+      "w": 375,
+      "h": 812,
+      "desc": "个人名片与二维码"
+    },
+    {
+      "id": "M08",
+      "cat": "miniprogram",
+      "name": "消息",
+      "file": "miniprogram/M08-messages.html",
+      "w": 375,
+      "h": 812,
+      "desc": "消息列表与偏好"
+    },
+    {
+      "id": "M09",
+      "cat": "miniprogram",
+      "name": "我的",
+      "file": "miniprogram/M09-profile.html",
+      "w": 375,
+      "h": 812,
+      "desc": "个人中心与功能入口"
+    },
+    {
+      "id": "M10",
+      "cat": "miniprogram",
+      "name": "登录",
+      "file": "miniprogram/M10-login.html",
+      "w": 375,
+      "h": 812,
+      "desc": "手机号登录表单"
+    },
+    {
+      "id": "M11",
+      "cat": "miniprogram",
+      "name": "入会申请",
+      "file": "miniprogram/M11-apply.html",
+      "w": 375,
+      "h": 812,
+      "desc": "企业信息与联系人表单"
+    },
+    {
+      "id": "M12",
+      "cat": "miniprogram",
+      "name": "企业档案",
+      "file": "miniprogram/M12-company.html",
+      "w": 375,
+      "h": 812,
+      "desc": "企业简介、能力标签与图片"
+    },
+    {
+      "id": "S01",
+      "cat": "website",
+      "name": "官网首页",
+      "file": "website/S01-index.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "首屏主张、数据条与能力卡片"
+    },
+    {
+      "id": "S02",
+      "cat": "website",
+      "name": "平台介绍",
+      "file": "website/S02-about.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "品牌叙事与平台能力"
+    },
+    {
+      "id": "S03",
+      "cat": "website",
+      "name": "会员权益",
+      "file": "website/S03-benefits.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "三档会员价格卡"
+    },
+    {
+      "id": "S04",
+      "cat": "website",
+      "name": "资源对接",
+      "file": "website/S04-resources.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "资源网络与需求登记表单"
+    },
+    {
+      "id": "S05",
+      "cat": "website",
+      "name": "活动",
+      "file": "website/S05-events.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "活动卡片列表"
+    },
+    {
+      "id": "S06",
+      "cat": "website",
+      "name": "联系我们",
+      "file": "website/S06-contact.html",
+      "w": 1440,
+      "h": 900,
+      "desc": "园区地址、商务联系与预约表单"
+    },
+    {
+      "id": "P01",
+      "cat": "material",
+      "name": "春季招商海报",
+      "file": "materials/P01-spring-poster.html",
+      "w": 1080,
+      "h": 1440,
+      "desc": "1080×1440 招商海报"
+    },
+    {
+      "id": "P02",
+      "cat": "material",
+      "name": "会员日海报",
+      "file": "materials/P02-memberday-poster.html",
+      "w": 1080,
+      "h": 1440,
+      "desc": "1080×1440 会员日海报"
+    },
+    {
+      "id": "P03",
+      "cat": "material",
+      "name": "公众号头图",
+      "file": "materials/P03-wechat-cover.html",
+      "w": 900,
+      "h": 383,
+      "desc": "900×383 公众号头图"
+    },
+    {
+      "id": "P04",
+      "cat": "material",
+      "name": "招聘长图",
+      "file": "materials/P04-hiring.html",
+      "w": 750,
+      "h": 1600,
+      "desc": "750×1600 招聘长图"
+    },
+    {
+      "id": "P05",
+      "cat": "material",
+      "name": "签到背景板",
+      "file": "materials/P05-checkin-board.html",
+      "w": 1920,
+      "h": 1080,
+      "desc": "1920×1080 活动签到背景板"
+    },
+    {
+      "id": "P06",
+      "cat": "material",
+      "name": "易拉宝",
+      "file": "materials/P06-rollup.html",
+      "w": 800,
+      "h": 2000,
+      "desc": "800×2000 易拉宝"
+    },
+    {
+      "id": "P07",
+      "cat": "material",
+      "name": "邀请函",
+      "file": "materials/P07-invitation.html",
+      "w": 1080,
+      "h": 1440,
+      "desc": "1080×1440 活动邀请函"
+    },
+    {
+      "id": "P08",
+      "cat": "material",
+      "name": "朋友圈九宫格",
+      "file": "materials/P08-moments.html",
+      "w": 1080,
+      "h": 1080,
+      "desc": "1080×1080 九宫格"
+    },
+    {
+      "id": "P09",
+      "cat": "material",
+      "name": "数据大屏封面",
+      "file": "materials/P09-dashboard-cover.html",
+      "w": 1920,
+      "h": 1080,
+      "desc": "1920×1080 年度报告封面"
+    },
+    {
+      "id": "P10",
+      "cat": "material",
+      "name": "白皮书封面",
+      "file": "materials/P10-whitepaper.html",
+      "w": 1240,
+      "h": 1754,
+      "desc": "1240×1754 白皮书封面"
+    }
+  ]
+}

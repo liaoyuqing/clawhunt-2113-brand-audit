@@ -1,0 +1,525 @@
+{
+ "id": "P02",
+ "category": "material",
+ "name": "会员日海报",
+ "file": "materials/P02-memberday-poster.html",
+ "viewport": {
+  "w": 1080,
+  "h": 1440
+ },
+ "texts": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+   "text": "MEMBERDAY 12.12",
+   "fg": "rgb(255, 255, 255)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 112,
+   "weight": 700,
+   "family": "Arial, sans-serif",
+   "lineHeight": "120px",
+   "tabular": "normal",
+   "rect": {
+    "x": 80,
+    "y": 200,
+    "w": 536,
+    "h": 240
+   },
+   "ratio": 1.0,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+   "text": "十二月会员日产业对接专场",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 56,
+   "weight": 700,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "72px",
+   "tabular": "normal",
+   "rect": {
+    "x": 80,
+    "y": 600,
+    "w": 336,
+    "h": 144
+   },
+   "ratio": 16.87,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+   "text": "30 家会员企业现场设展一对一撮合 · 主题分享 · 茶歇交流",
+   "fg": "rgb(90, 98, 112)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 30,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 80,
+    "y": 800,
+    "w": 440,
+    "h": 80
+   },
+   "ratio": 6.15,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>span.pill:nth-of-type(1)",
+   "text": "立即报名",
+   "fg": "rgb(255, 255, 255)",
+   "bg": [
+    "rgb(200, 161, 90)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 26,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 80,
+    "y": 1161,
+    "w": 160,
+    "h": 59
+   },
+   "ratio": 2.41,
+   "required": 3.0,
+   "large": true,
+   "background": "#C8A15A",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)",
+   "text": "仅限 120 席 · 会员优先",
+   "fg": "rgb(200, 161, 90)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 26,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 80,
+    "y": 1285,
+    "w": 265,
+    "h": 35
+   },
+   "ratio": 2.41,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(10)",
+   "text": "扫码报名",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 16,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 936,
+    "y": 1339,
+    "w": 64,
+    "h": 21
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  }
+ ],
+ "styles": {
+  "fontSizes": {
+   "16": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(10)"
+    ]
+   },
+   "26": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>span.pill:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   },
+   "30": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "56": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "112": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "weights": {
+   "400": {
+    "count": 6,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)"
+    ]
+   },
+   "700": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   }
+  },
+  "families": {
+   "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif": {
+    "count": 7,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "Arial, sans-serif": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "lineHeights": {
+   "NaN": {
+    "count": 6,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)"
+    ]
+   },
+   "1.07": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   },
+   "1.29": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   }
+  },
+  "gaps": {},
+  "paddings": {
+   "12px/28px": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>span.pill:nth-of-type(1)"
+    ]
+   }
+  },
+  "margins": {},
+  "radii": {
+   "999px": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>span.pill:nth-of-type(1)"
+    ]
+   }
+  },
+  "rowHeights": {},
+  "fgColors": {
+   "rgb(26, 29, 36)": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)"
+    ]
+   },
+   "rgb(255, 255, 255)": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>span.pill:nth-of-type(1)"
+    ]
+   },
+   "rgb(90, 98, 112)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "rgb(200, 161, 90)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   },
+   "rgb(138, 147, 163)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(10)"
+    ]
+   }
+  },
+  "bgColors": {
+   "rgb(255, 255, 255)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)"
+    ]
+   },
+   "rgb(245, 247, 250)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(1)"
+    ]
+   },
+   "rgb(26, 79, 214)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(2)"
+    ]
+   },
+   "rgb(200, 161, 90)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>span.pill:nth-of-type(1)"
+    ]
+   }
+  }
+ },
+ "logos": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(3)>img:nth-of-type(1)",
+   "src": "../shared/logo-mono-white.svg",
+   "rect": {
+    "x": 80,
+    "y": 72,
+    "w": 200,
+    "h": 44
+   },
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "ratio": NaN,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "boxShadow": "none",
+   "gap": 72,
+   "nearest": "div",
+   "edgeGap": 72
+  }
+ ],
+ "icons": [],
+ "images": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(3)>img:nth-of-type(1)",
+   "alt": "合序会员空间",
+   "src": "../shared/logo-mono-white.svg",
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "rendered": {
+    "w": 200,
+    "h": 44
+   },
+   "ratio": 4.545454545454546,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "objectFit": "fill",
+   "borderRadius": "0px"
+  }
+ ],
+ "copyHits": [],
+ "axe": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+    "nodes": [
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#ffffff",
+         "bgColor": "#c8a15a",
+         "contrastRatio": 2.41,
+         "fontSize": "19.5pt (26px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "3:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<span class=\"pill\" style=\"background:#C8A15A;color:#fff;font-size:26px;padding:12px 28px\">立即报名</span>",
+          "target": [
+           "span"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #c8a15a, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<span class=\"pill\" style=\"background:#C8A15A;color:#fff;font-size:26px;padding:12px 28px\">立即报名</span>",
+      "target": [
+       "span"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #c8a15a, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#c8a15a",
+         "bgColor": "#f5f7fa",
+         "contrastRatio": 2.24,
+         "fontSize": "19.5pt (26px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "3:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:#F5F7FA\"></div>",
+          "target": [
+           ".canvas > div:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 2.24 (foreground color: #c8a15a, background color: #f5f7fa, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;left:80px;bottom:120px;font-size:26px;color:#C8A15A\">仅限 120 席 · 会员优先</div>",
+      "target": [
+       "div:nth-child(8)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.24 (foreground color: #c8a15a, background color: #f5f7fa, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#f5f7fa",
+         "contrastRatio": 2.88,
+         "fontSize": "12.0pt (16px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:#F5F7FA\"></div>",
+          "target": [
+           ".canvas > div:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 2.88 (foreground color: #8a93a3, background color: #f5f7fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;right:80px;bottom:80px;font-size:16px;color:#8A93A3\">扫码报名</div>",
+      "target": [
+       "div:nth-child(10)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #8a93a3, background color: #f5f7fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "incomplete": [],
+  "testEngine": {
+   "name": "axe-core",
+   "version": "4.10.2"
+  }
+ }
+}

@@ -1,0 +1,693 @@
+{
+ "id": "P04",
+ "category": "material",
+ "name": "招聘长图",
+ "file": "materials/P04-hiring.html",
+ "viewport": {
+  "w": 750,
+  "h": 1600
+ },
+ "texts": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(3)",
+   "text": "加入我们",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 56,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 40,
+    "y": 120,
+    "w": 224,
+    "h": 74
+   },
+   "ratio": 16.87,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+   "text": "和一群相信连接的人，一起做产业互联网",
+   "fg": "rgb(90, 98, 112)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 24,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 40,
+    "y": 200,
+    "w": 432,
+    "h": 31
+   },
+   "ratio": 6.15,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)",
+   "text": "招商经理",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 32,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 372,
+    "w": 606,
+    "h": 42
+   },
+   "ratio": 15.71,
+   "required": 3.0,
+   "large": true,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(2)",
+   "text": "杭州 · 5 年以上产业园区经验",
+   "fg": "rgb(90, 98, 112)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 20,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 426,
+    "w": 606,
+    "h": 26
+   },
+   "ratio": 5.73,
+   "required": 4.5,
+   "large": false,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(3)",
+   "text": "负责会员企业拓展与签约，维护园区生态。",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 20,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "34px",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 472,
+    "w": 606,
+    "h": 34
+   },
+   "ratio": 15.71,
+   "required": 4.5,
+   "large": false,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)",
+   "text": "产品经理",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 32,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 672,
+    "w": 606,
+    "h": 42
+   },
+   "ratio": 15.71,
+   "required": 3.0,
+   "large": true,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(2)",
+   "text": "杭州 · 3 年以上 B 端产品经验",
+   "fg": "rgb(90, 98, 112)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 20,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 726,
+    "w": 606,
+    "h": 26
+   },
+   "ratio": 5.73,
+   "required": 4.5,
+   "large": false,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(3)",
+   "text": "负责会员工作台与资源对接产品线。",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 20,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "34px",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 772,
+    "w": 606,
+    "h": 34
+   },
+   "ratio": 15.71,
+   "required": 4.5,
+   "large": false,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)",
+   "text": "运营专员",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 32,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 972,
+    "w": 606,
+    "h": 42
+   },
+   "ratio": 15.71,
+   "required": 3.0,
+   "large": true,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(2)",
+   "text": "杭州 · 1 年以上社群运营经验",
+   "fg": "rgb(90, 98, 112)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 20,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 1026,
+    "w": 606,
+    "h": 26
+   },
+   "ratio": 5.73,
+   "required": 4.5,
+   "large": false,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(3)",
+   "text": "负责会员活动与内容运营。",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(245, 247, 250)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 20,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "34px",
+   "tabular": "normal",
+   "rect": {
+    "x": 72,
+    "y": 1072,
+    "w": 606,
+    "h": 34
+   },
+   "ratio": 15.71,
+   "required": 4.5,
+   "large": false,
+   "background": "#F5F7FA",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(9)",
+   "text": "📮 简历投递：hr@example.com",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 26,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 40,
+    "y": 1240,
+    "w": 391,
+    "h": 35
+   },
+   "ratio": 16.87,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(10)",
+   "text": "💡 我们提供：六险一金 · 弹性工作 · 年度体检",
+   "fg": "rgb(26, 29, 36)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 26,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 40,
+    "y": 1300,
+    "w": 529,
+    "h": 35
+   },
+   "ratio": 16.87,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": true
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(11)",
+   "text": "合序会员空间 · 让每一次连接都发生",
+   "fg": "rgb(138, 147, 163)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 18,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 40,
+    "y": 1496,
+    "w": 285,
+    "h": 24
+   },
+   "ratio": 3.1,
+   "required": 4.5,
+   "large": false,
+   "background": "#FFFFFF",
+   "pass": false
+  }
+ ],
+ "styles": {
+  "fontSizes": {
+   "16": {
+    "count": 4,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)"
+    ]
+   },
+   "18": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(11)"
+    ]
+   },
+   "20": {
+    "count": 6,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(2)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(2)"
+    ]
+   },
+   "24": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   },
+   "26": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(9)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(10)"
+    ]
+   },
+   "32": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)"
+    ]
+   },
+   "56": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(3)"
+    ]
+   }
+  },
+  "weights": {
+   "400": {
+    "count": 14,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "600": {
+    "count": 4,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)"
+    ]
+   }
+  },
+  "families": {
+   "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif": {
+    "count": 18,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "lineHeights": {
+   "NaN": {
+    "count": 15,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   },
+   "1.7": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(3)"
+    ]
+   }
+  },
+  "gaps": {},
+  "paddings": {
+   "32px/32px": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   }
+  },
+  "margins": {
+   "12px/0px": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(2)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(2)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(2)"
+    ]
+   },
+   "20px/0px": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(3)"
+    ]
+   }
+  },
+  "radii": {
+   "8px": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   }
+  },
+  "rowHeights": {},
+  "fgColors": {
+   "rgb(26, 29, 36)": {
+    "count": 13,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(3)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "rgb(90, 98, 112)": {
+    "count": 4,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(2)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(2)"
+    ]
+   },
+   "rgb(138, 147, 163)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(11)"
+    ]
+   }
+  },
+  "bgColors": {
+   "rgb(255, 255, 255)": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(1)"
+    ]
+   },
+   "rgb(221, 227, 236)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "rgb(245, 247, 250)": {
+    "count": 3,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   }
+  }
+ },
+ "logos": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(2)>img:nth-of-type(1)",
+   "src": "../shared/logo-primary.svg",
+   "rect": {
+    "x": 40,
+    "y": 40,
+    "w": 120,
+    "h": 27
+   },
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "ratio": NaN,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "boxShadow": "none",
+   "gap": 40,
+   "nearest": "div",
+   "edgeGap": 40
+  }
+ ],
+ "icons": [],
+ "images": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(2)>img:nth-of-type(1)",
+   "alt": "合序会员空间",
+   "src": "../shared/logo-primary.svg",
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "rendered": {
+    "w": 120,
+    "h": 27
+   },
+   "ratio": 4.444444444444445,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "objectFit": "fill",
+   "borderRadius": "0px"
+  }
+ ],
+ "copyHits": [],
+ "axe": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+    "nodes": [
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": "#8a93a3",
+         "bgColor": "#ffffff",
+         "contrastRatio": 3.09,
+         "fontSize": "13.5pt (18px)",
+         "fontWeight": "normal",
+         "messageKey": null,
+         "expectedContrastRatio": "4.5:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:#fff\"></div>",
+          "target": [
+           ".canvas > div:nth-child(1)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;left:40px;bottom:80px;font-size:18px;color:#8A93A3\">合序会员空间 · 让每一次连接都发生</div>",
+      "target": [
+       "div:nth-child(11)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.09 (foreground color: #8a93a3, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "incomplete": [],
+  "testEngine": {
+   "name": "axe-core",
+   "version": "4.10.2"
+  }
+ }
+}

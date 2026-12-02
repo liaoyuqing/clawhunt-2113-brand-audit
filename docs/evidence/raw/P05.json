@@ -1,0 +1,468 @@
+{
+ "id": "P05",
+ "category": "material",
+ "name": "签到背景板",
+ "file": "materials/P05-checkin-board.html",
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "texts": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+   "text": "十二月会员日",
+   "fg": "rgb(255, 255, 255)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 128,
+   "weight": 600,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "140px",
+   "tabular": "normal",
+   "rect": {
+    "x": 120,
+    "y": 380,
+    "w": 768,
+    "h": 140
+   },
+   "ratio": 1.0,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+   "text": "产业对接专场 · 2026.12.12",
+   "fg": "rgb(200, 161, 90)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 44,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 120,
+    "y": 560,
+    "w": 595,
+    "h": 59
+   },
+   "ratio": 2.41,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)",
+   "text": "签到请出示会员码 · 合序会员空间",
+   "fg": "rgb(214, 226, 250)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 28,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 120,
+    "y": 923,
+    "w": 415,
+    "h": 37
+   },
+   "ratio": 1.3,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": false
+  },
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)",
+   "text": "现场对接一对一撮合",
+   "fg": "rgb(255, 255, 255)",
+   "bg": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 255, 255)"
+   ],
+   "bgImage": false,
+   "size": 26,
+   "weight": 400,
+   "family": "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+   "lineHeight": "normal",
+   "tabular": "normal",
+   "rect": {
+    "x": 1520,
+    "y": 610,
+    "w": 220,
+    "h": 70
+   },
+   "ratio": 1.0,
+   "required": 3.0,
+   "large": true,
+   "background": "#FFFFFF",
+   "pass": false
+  }
+ ],
+ "styles": {
+  "fontSizes": {
+   "16": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)"
+    ]
+   },
+   "26": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   },
+   "28": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "44": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "128": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "weights": {
+   "400": {
+    "count": 4,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "600": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "families": {
+   "\"Microsoft YaHei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif": {
+    "count": 5,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   }
+  },
+  "lineHeights": {
+   "NaN": {
+    "count": 4,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   },
+   "1.09": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)"
+    ]
+   }
+  },
+  "gaps": {},
+  "paddings": {},
+  "margins": {},
+  "radii": {
+   "50%": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(7)"
+    ]
+   }
+  },
+  "rowHeights": {},
+  "fgColors": {
+   "rgb(26, 29, 36)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)"
+    ]
+   },
+   "rgb(255, 255, 255)": {
+    "count": 2,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(4)",
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(8)"
+    ]
+   },
+   "rgb(200, 161, 90)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(5)"
+    ]
+   },
+   "rgb(214, 226, 250)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(6)"
+    ]
+   }
+  },
+  "bgColors": {
+   "rgb(255, 255, 255)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)"
+    ]
+   },
+   "rgb(11, 44, 134)": {
+    "count": 1,
+    "examples": [
+     "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div:nth-of-type(1)"
+    ]
+   }
+  }
+ },
+ "logos": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(3)>img:nth-of-type(1)",
+   "src": "../shared/logo-mono-white.svg",
+   "rect": {
+    "x": 120,
+    "y": 96,
+    "w": 320,
+    "h": 60
+   },
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "ratio": NaN,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "boxShadow": "none",
+   "gap": 96,
+   "nearest": "div",
+   "edgeGap": 96
+  }
+ ],
+ "icons": [],
+ "images": [
+  {
+   "selector": "body:nth-of-type(1)>div.canvas:nth-of-type(1)>div.mark:nth-of-type(3)>img:nth-of-type(1)",
+   "alt": "合序会员空间",
+   "src": "../shared/logo-mono-white.svg",
+   "natural": {
+    "w": 180,
+    "h": 40
+   },
+   "rendered": {
+    "w": 320,
+    "h": 60
+   },
+   "ratio": 5.333333333333333,
+   "naturalRatio": 4.5,
+   "filter": "none",
+   "objectFit": "fill",
+   "borderRadius": "0px"
+  }
+ ],
+ "copyHits": [
+  {
+   "rule": "日期格式",
+   "match": "2026.12.12",
+   "context": "员日 产业对接专场 · 2026.12.12 签到请出示会员码 · "
+  }
+ ],
+ "axe": {
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+    "nodes": [
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": null,
+         "bgColor": null,
+         "contrastRatio": 0,
+         "fontSize": "96.0pt (128px)",
+         "fontWeight": "normal",
+         "messageKey": "bgGradient",
+         "expectedContrastRatio": "3:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 70% 30%, rgba(26,79,214,.9), rgba(11,44,134,0) 60%)\"></div>",
+          "target": [
+           "div:nth-child(2)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element's background color could not be determined due to a background gradient"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;left:120px;top:380px;color:#fff;font-size:128px;line-height:140px;font-weight:600\">十二月会员日</div>",
+      "target": [
+       "div:nth-child(4)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": null,
+         "bgColor": null,
+         "contrastRatio": 0,
+         "fontSize": "33.0pt (44px)",
+         "fontWeight": "normal",
+         "messageKey": "bgGradient",
+         "expectedContrastRatio": "3:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 70% 30%, rgba(26,79,214,.9), rgba(11,44,134,0) 60%)\"></div>",
+          "target": [
+           "div:nth-child(2)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element's background color could not be determined due to a background gradient"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;left:120px;top:560px;color:#C8A15A;font-size:44px;letter-spacing:.08em\">产业对接专场 · 2026.12.12</div>",
+      "target": [
+       "div:nth-child(5)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": null,
+         "bgColor": null,
+         "contrastRatio": 0,
+         "fontSize": "21.0pt (28px)",
+         "fontWeight": "normal",
+         "messageKey": "bgGradient",
+         "expectedContrastRatio": "3:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 70% 30%, rgba(26,79,214,.9), rgba(11,44,134,0) 60%)\"></div>",
+          "target": [
+           "div:nth-child(2)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element's background color could not be determined due to a background gradient"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;left:120px;bottom:120px;color:#D6E2FA;font-size:28px\">签到请出示会员码 · 合序会员空间</div>",
+      "target": [
+       "div:nth-child(6)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "any": [
+       {
+        "id": "color-contrast",
+        "data": {
+         "fgColor": null,
+         "bgColor": null,
+         "contrastRatio": 0,
+         "fontSize": "19.5pt (26px)",
+         "fontWeight": "normal",
+         "messageKey": "bgGradient",
+         "expectedContrastRatio": "3:1",
+         "shadowColor": null
+        },
+        "relatedNodes": [
+         {
+          "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 70% 30%, rgba(26,79,214,.9), rgba(11,44,134,0) 60%)\"></div>",
+          "target": [
+           "div:nth-child(2)"
+          ]
+         }
+        ],
+        "impact": "serious",
+        "message": "Element's background color could not be determined due to a background gradient"
+       }
+      ],
+      "all": [],
+      "none": [],
+      "impact": "serious",
+      "html": "<div style=\"position:absolute;right:180px;bottom:400px;color:#fff;font-size:26px;text-align:center;width:220px\">现场对接<br>一对一撮合</div>",
+      "target": [
+       "div:nth-child(8)"
+      ],
+      "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+     }
+    ]
+   }
+  ],
+  "testEngine": {
+   "name": "axe-core",
+   "version": "4.10.2"
+  }
+ }
+}
